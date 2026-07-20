@@ -11,6 +11,7 @@ from tqdm import tqdm
 from API import *
 from utils import *
 import glob
+print("Using SimVP model")
 
 
 class Exp:
