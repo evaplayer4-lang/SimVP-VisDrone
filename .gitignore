@@ -1,0 +1,30 @@
+# ===== Python 缓存 =====
+__pycache__/
+*.pyc
+*.pyo
+
+# ===== 编辑器和系统文件 =====
+.vscode/
+*.swp
+*.swo
+*~
+
+# ===== 原始数据集（太大，不上传）=====
+data/moving_mnist/
+data/visdrone/
+
+# ===== 预处理后的数据（通常也太大了，不上传）=====
+data/visdrone_processed/
+
+# ===== 无关的 zip 数据集 =====
+data/kth.zip
+data/TrafficBJ.zip
+
+# ===== 备份和调试结果（非必要）=====
+results/Debug/
+results/visdrone_baseline_backup/
+results/visdrone_K5/
+
+# ===== 这些如果你不需要也可以加上 =====
+readme_figures/
+! environment.yml
